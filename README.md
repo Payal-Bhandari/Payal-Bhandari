@@ -8,12 +8,15 @@
 
 Here are some ideas to get you started:-->
 
-I'm a CSE Graduate student at University of California San Diego. I love to solve challenges(A competitve Programmer) and also to play around with data bases, algorithms and machine learning. I love to give back to the community, so aim to become a proud lady engineer focusing on women empowerment in STEM. I recently undergraduated(#Class of 2020) with a GPA of 9.5 (Always focused on Academics)
+Engineer building software systems at the intersection of AI and engineering. M.S. in Computer Science with a specialization in AI, and currently pursuing a second specialization through Stanford's Professional AI Certification program lately, that means building GPT-2 from scratch!
 
-- 🌱 I’m currently learning Docker, Jenkins, AWS
+Currently a Software Engineer at Salesforce, where I work on building enterprise-scale integration platforms, intelligent systems, agentic engineering and AI infrastructure. Passionate about building products that solve real-world problems, exploring what's next in AI, and creating things that make life better. 
+
+Beyond engineering, I'm passionate about product building, aesthetics, good food, and really good coffee. Always curious, always building, and always exploring something new.
+
+- 🌱 I’m currently working on LLM from scratch
 - 👯 I’m looking to collaborate with coding enthusiasts and contribute to more open souce projects. 
 - 💬 What can I help you with? Pretty much nerd stuff and Machine Learning. 
-- ⚡ Fun fact: When you don't find me coding, you'd most likely find me exploring the world, playing badminton or reading!
 
 
 How to Connect with me?
